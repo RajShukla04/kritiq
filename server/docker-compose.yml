@@ -1,0 +1,14 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: kritiq
+      POSTGRES_PASSWORD: kritiq
+      POSTGRES_DB: kritiq
+    ports:
+      - "5433:5432"
+    volumes:
+      - kritiq_pgdata:/var/lib/postgresql/data
+
+volumes:
+  kritiq_pgdata:
