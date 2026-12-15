@@ -63,7 +63,7 @@ Open http://localhost:5173
 
 ## Deployment
 
-It's under devellopment.
+It's under development.
 
 ## Get OpenRouter Key
 
